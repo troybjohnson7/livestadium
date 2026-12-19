@@ -6,10 +6,10 @@
       "notes": [
         "More reliable game-day scores: if the main live score server can't be reached, your screen switches to a backup server automatically.",
         "Automatic recovery: if your screen loses its connection to live scores, it reconnects and, if needed, restarts itself within a few minutes. No unplugging needed.",
-        "Clearer status message: \"Can't reach live scores - retrying\" instead of error codes.",
+        "Clearer status message when your screen can't get scores, instead of error codes.",
         "The countdown shows \"Syncing clock\" for a moment after startup instead of a wrong number of days.",
         "Touchdown, field goal, 2-point and win celebrations now land cleanly.",
-        "New: Fight Night mode for fight-night builds."
+        "New: Fight Night mode, available under League on the setup page."
       ]
     },
     {
