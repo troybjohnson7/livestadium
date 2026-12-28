@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "2.4.9",
+      "date": "2026-12-28",
+      "notes": [
+        "Better recovery during games: your screen now catches more kinds of stuck scores and gets back to live scores by itself.",
+        "If your WiFi drops during a game, the last score stays on the screen with the time it was updated.",
+        "Fixes a problem that could make the screen restart while starting up."
+      ]
+    },
+    {
       "version": "2.4.8",
       "date": "2026-12-19",
       "notes": [
