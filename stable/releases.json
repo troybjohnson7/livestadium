@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "2.4.10",
+      "date": "2026-12-29",
+      "notes": [
+        "Steadier scores on weak WiFi: score updates are now about a tenth of the size.",
+        "Short interruptions no longer put a message on the screen. If a score is more than a minute old, the screen shows when it was last updated.",
+        "The screen tells you to check your WiFi only when your WiFi has been down for 5 minutes."
+      ]
+    },
+    {
       "version": "2.4.9",
       "date": "2026-12-28",
       "notes": [
