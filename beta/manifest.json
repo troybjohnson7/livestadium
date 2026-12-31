@@ -1,9 +1,9 @@
 {
-  "version": "2.4.10",
-  "file": "LiveStadium-2.4.10.bin",
-  "size": 2313856,
-  "sha256": "67be2ac5da1af8ecfcc88b0c1ca411badf17148475c96f56052b9e51d554a964",
-  "sig": "wLBu7PHY+UnTJLkFnKko6JOMcqhAgcqoxE9CFhahipqXYTmJ+PUOJwQSpmhCd2riLkXzq9rg1FHoOTK1I0Ciow==",
+  "version": "2.4.11",
+  "file": "LiveStadium-2.4.11.bin",
+  "size": 2315120,
+  "sha256": "6cd077d7ae50465d47c8d41263fd873fd770610c6223545a5d3198b2be1ea8d1",
+  "sig": "vXY/ieFuPbSUD95lAolj58JduSSyT4mXCaiJzk065tihVUPcRe3glSupOzD+qmCxawLDB+3oga8EPUTQmY/ZKQ==",
   "notes": "",
-  "made": "2026-12-29T14:50:01.148Z"
+  "made": "2026-12-30T19:10:18.009Z"
 }
