@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "2.4.11",
+      "date": "2026-12-30",
+      "notes": [
+        "College playoff teams now count down to their next game.",
+        "Team logos that blended into the background are easier to see.",
+        "More reliable when you change teams or sports."
+      ]
+    },
+    {
       "version": "2.4.10",
       "date": "2026-12-29",
       "notes": [
